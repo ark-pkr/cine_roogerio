@@ -1,0 +1,16 @@
+{
+  "name": "Cine Roogério",
+  "short_name": "CineRoogério",
+  "description": "Sistema de Gerenciamento Otaku v4.0",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ec0a0a",
+  "icons": [
+    {
+      "src": "https://www.pngmart.com/files/13/JoJos-Bizarre-Advent-PNG-photos.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
